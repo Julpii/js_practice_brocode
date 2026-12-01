@@ -1,0 +1,228 @@
+variables : a container that stores values. behaves as of ot were the value it contains.
+
+ - declaration : to set a variable by ising let. 
+ example: let x; <-- this made a variable called "x"
+ they are also unique, there cant be 2 of the same variable
+
+ -  assignment : to give a variable a value
+ example: x = 1000 <-- this means that x contains/has a value of "100"
+
+heres a full example:
+let x;
+x = 123;
+
+console.log(x); ---> this will show 123 since the value of "x" is 123
+
+you can do declaration and assigments in one go
+
+example : let x = 123;
+
+this is used when you know what the value should be. if there is a user input needed, then you dont do it like this 
+
+============================================================================================
+
+type of values
+// to insert a variable you can use ${}. 
+
+- numbers : by writing the numbers right away. 
+example : 
+let age = 25;
+console.log(`you are ${age} years old`);
+
+result --> you are 25 years old
+
+- string : using "". 
+example : 
+let firstName = Julpi123;
+console.log(`Good morning ${fisrtName}!`);
+
+result --> Good MoMning Julpi123!
+
+- booleans : either true or false
+
+example :
+let online = true
+cosole.log(`Julpi123 is online = ${online}`);
+
+result --> Julpi123 is online : true
+
+if you change the boolean into false itll be like this
+
+let online = false
+cosole.log(`Julpi123 is online = ${online}`);
+
+result --> Julpi123 is online : false
+
+============================================================================================
+
+arithmetic operators
+
+operands (such as values, variables, etc)
+operators ( such as + - * /)
+ex : 11 = x + 5;
+
+example :
+
+let students = 30;
+
+students = students + 1;
+--> this will add 1 to the stduent variable  (which is 31 (30+1))
+
+students = students -1;
+--> this will decrease 1 to the stduent variable (which is 29 (30-1))
+
+and so on.
+
+u can use ** to do exponents
+
+example :
+
+students = students ** 2;
+--> will show 900 (30*30)
+
+use % to use modulist operators
+
+example : 
+students = students % 2;
+--> will show 0 cuz 30/2 bisa habis, if the value was 31 then it will show 1 bcs there are some left (which is 1)
+
+________________augmented assigment opertaors____________________
+
+to not rewrite the variable, do this
+
+students += 1;  ----> will show 31 (if the current students are 30)
+students -= 1;  ---> will show 29
+students *=2; ---> will times by 2
+stduents /=2; ---> will devide by 2
+students **= 2; ---> will square by 2x
+stduents %= 2;  ---> will modulist by 2.
+
+to increase or decrease a valuable by only one, u can do
+
+students++;
+stduents--;
+
+
+_____________ operator precedence (urutan pas ngitung) ________________
+
+1. tanda kurung ()
+2. exponents
+3. perkalian & pembagian & modulo
+4. perjumlahan & pengurangan
+
+==========================================================================================================
+
+accept user input
+
+easy way = use window prompt
+
+example : 
+let username;
+
+username = window.prompt("whats your username?");
+---> when the code runs there will be a modal popping up for the user to fill (like a spam)
+
+pro way : use html textbox
+
+make a function. check the ngodonf file
+
+================================================================================================================
+
+type conversion
+
+to change the data type value to another (strings, numbers, booleans)
+exmaple:
+
+let age = window.promopt("How old are you?");
+age+=1;
+
+for example u inputed 21 ------> the code will show 211 instead of 22 (21+2) because the data is still a string
+
+to change it u can do this
+
+let age = window.promopt("How old are you?");
+age = Number(age);   <----------- this will change the data into number instead of string
+age+=1;
+
+---> now the code will show 22 because its a number data type
+
+another example:
+
+let x = "mole";
+let y = "mole";
+let z = "mole";
+
+x = Number(x);
+y = String(y);
+z + Boolean(z);
+
+if u console.log all of them and show the data type of them, it will show:
+
+NaN 'number'            | note : NaN means Not A Number
+mole string             |  
+true 'boolean'          | as for boolean, as long there is a value it will automaticly shows true. 
+                        | either its a string or a number.
+                        | this is pretty usefull when u wanna check if the user input is empty or not.
+                           
+
+======================================================================================================
+
+
+constants (conts)
+is a variable that cant be changed once u assign them
+
+so instead of using let (which the value could be changed), 
+u use const so the value of the variable stays as the furst value u inputed.
+
+example:
+let parentsName = "jeffrey";
+let age = 36;
+
+parentsName = "trump"; <---- this command changes the value of the first "parentsName" command, 
+which in this scenario, it shouldnt.
+
+so we use this
+
+const parentsname = "jeffrey";
+let age = 36;
+
+now if you or someone tried to use another command to change the value of a const,
+it shouldnt be possible. itll show an error instead of changing the value.
+
+
+===========================================================================================================
+
+math
+
+is a built-in object that provides a collection of properties and methods
+
+example in the math file thing
+
+ ========================================================================================
+
+ if statements
+
+ if a condition is true, execute some code. if not, do somthing else
+
+example:
+
+let age = 25;
+
+if(age >= 18){
+    console.log("Welcome to the website");
+}
+else{
+    console.log("You must be above 18 to enter this site");
+}
+
+you can also use boolean on if statements
+example:
+
+let isStudent = true;
+
+if(isStudent){
+    console.log("you are a student")
+}
+else{
+    console.log("you are not a student")
+}
